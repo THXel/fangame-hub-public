@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "version": "mission-ext-1",
-  "generated_at": "2026-12-06T17:43:13.237540+00:00",
-  "updated_at": "2026-12-06T17:43:13.234345+00:00",
+  "generated_at": "2026-12-06T18:01:48.248525+00:00",
+  "updated_at": "2026-12-06T18:01:48.245268+00:00",
   "stale_after_minutes": 180,
   "bridge_enabled": true,
   "status": "active",
@@ -15,7 +15,7 @@
   "mode": "separate",
   "completion_rule": "all",
   "overall": {
-    "percent": 23.3,
+    "percent": 23.967,
     "label": "Gesamtübersicht",
     "display": "3 Teilziele"
   },
@@ -43,15 +43,15 @@
     {
       "key": "channel_points",
       "label": "Kanalpunkte",
-      "value": 19000,
+      "value": 20000,
       "goal": 50000,
-      "remaining": 31000,
-      "percent": 38.0,
+      "remaining": 30000,
+      "percent": 40.0,
       "complete": false,
-      "display": "19.000 / 50.000"
+      "display": "20.000 / 50.000"
     }
   ],
-  "contribution_count": 40,
+  "contribution_count": 41,
   "thumbnail_file": "thumbnail.webp",
   "thumbnail_url": "https://thxel.github.io/fangame-hub-public/mission-extension/thumbnail.webp",
   "hub_url": "https://thxel.github.io/fangame-hub-public/"
