@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13 16:39 UTC",
+  "updated": "2026-12-13 16:40 UTC",
   "source_updated": "",
   "version": "ext-3",
   "games": [
@@ -175,6 +175,25 @@
       "last_played": "2026-01-18 17:17"
     },
     {
+      "lutris_id": 42,
+      "title": "I Wanna Start A Party",
+      "status": "Completed",
+      "deaths": "1",
+      "playtime_str": "9 min",
+      "playtime_override_text": "05:10:20",
+      "last_played_str": "2026-12-13 17:40",
+      "last_played_sort_ts": 1797180002,
+      "rating_10": 10.0,
+      "difficulty_100": 39.0,
+      "df_avg_rating": 9.8,
+      "df_avg_difficulty": 22.0,
+      "df_thumb_url": "https://delicious-fruit.com/ratings/screenshots/26245_000082c7",
+      "thumb_public": "assets/panel-thumbs/48cefbf4aff378baec9b140e.png",
+      "df_url": "https://delicious-fruit.com/ratings/game_details.php?id=26245",
+      "time": "05:10:20",
+      "last_played": "2026-12-13 17:40"
+    },
+    {
       "lutris_id": 1,
       "title": "I Wanna Be The Boshy",
       "status": "Completed",
@@ -192,25 +211,6 @@
       "df_url": "https://delicious-fruit.com/ratings/game_details.php?id=11890",
       "time": ">9000min",
       "last_played": "2026-12-13 17:39"
-    },
-    {
-      "lutris_id": 42,
-      "title": "I Wanna Start A Party",
-      "status": "Completed",
-      "deaths": "1",
-      "playtime_str": "9 min",
-      "playtime_override_text": "05:09:50",
-      "last_played_str": "2026-10-29 20:42",
-      "last_played_sort_ts": 1793302956,
-      "rating_10": 10.0,
-      "difficulty_100": 39.0,
-      "df_avg_rating": 9.8,
-      "df_avg_difficulty": 22.0,
-      "df_thumb_url": "https://delicious-fruit.com/ratings/screenshots/26245_000082c7",
-      "thumb_public": "assets/panel-thumbs/48cefbf4aff378baec9b140e.png",
-      "df_url": "https://delicious-fruit.com/ratings/game_details.php?id=26245",
-      "time": "05:09:50",
-      "last_played": "2026-10-29 20:42"
     },
     {
       "lutris_id": 16,
